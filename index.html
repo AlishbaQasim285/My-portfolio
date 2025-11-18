@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Alisba Qasim — Portfolio</title>
+    <link rel="stylesheet" href="./port.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Poppins:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container">
+        <div class="brand">Alisba Qasim</div>
+        <nav class="nav">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Animated gradient background / blobs -->
+      <section class="hero" id="home" aria-label="Hero section">
+        <div class="bg-blobs" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <h1 class="name">Alisba Qasim</h1>
+            <p class="sub">Full Stack Web Developer (MERN Stack)</p>
+            <div class="typing">
+              <span id="typed"></span><span class="cursor">|</span>
+            </div>
+            <p class="lead">
+              Passionate web developer building responsive, user-friendly apps
+              using HTML, CSS, JavaScript and the MERN stack.
+            </p>
+
+            <div class="hero-ctas">
+              <a class="btn primary" href="#projects">See Projects</a>
+              <a class="btn ghost" href="#contact">Contact Me</a>
+            </div>
+
+            <div class="quick-contact">
+              <a href="mailto:alisbaqasim11@gmail.com"
+                >alisbaqasim11@gmail.com</a
+              >
+              <span>•</span>
+              <a href="tel:+923010014948">+92 301 0014948</a>
+              <span>•</span>
+              <span>Ichra, Lahore</span>
+            </div>
+          </div>
+
+          <div class="hero-card reveal">
+            <div class="profile-photo" aria-hidden="true">
+              <!-- decorative circle -->
+              <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="g" x1="0" x2="1">
+                    <stop offset="0" stop-color="#7b61ff" />
+                    <stop offset="1" stop-color="#00d4ff" />
+                  </linearGradient>
+                </defs>
+                <circle cx="100" cy="100" r="90" fill="url(#g)"></circle>
+              </svg>
+            </div>
+
+            <div class="card-body">
+              <h3>Quick Info</h3>
+              <ul class="info-list">
+                <li><strong>Role:</strong> Full Stack Web Developer (MERN)</li>
+                <li><strong>Location:</strong> Ichra, Lahore</li>
+                <li><strong>Email:</strong> alisbaqasim11@gmail.com</li>
+                <li>
+                  <strong>GitHub:</strong>
+                  <a
+                    href="https://github.com/AlishbaQasim285"
+                    target="_blank"
+                    rel="noopener"
+                    >AlishbaQasim285</a
+                  >
+                </li>
+              </ul>
+              <div class="mini-skills">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span
+                ><span>React</span><span>Node</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section container" id="about">
+        <h2 class="section-title">About</h2>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm a passionate web developer with a strong foundation in HTML,
+              CSS, JavaScript and the MERN stack. I enjoy building interactive,
+              responsive user experiences and learning by creating practical
+              projects like weather apps, calculators, digital clocks, and
+              password generators.
+            </p>
+            <p>
+              I focus on clean code, accessibility, responsive design, and
+              continuous learning. I'm eager to work on real-world projects to
+              sharpen my skills and contribute as a full stack developer.
+            </p>
+          </div>
+
+          <div class="stats reveal">
+            <div class="stat">
+              <div class="num">4+</div>
+              <div class="label">Small projects</div>
+            </div>
+            <div class="stat">
+              <div class="num">2024</div>
+              <div class="label">Freelance since</div>
+            </div>
+            <div class="stat">
+              <div class="num">MERN</div>
+              <div class="label">Stack</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="section dark" id="projects">
+        <div class="container">
+          <h2 class="section-title">Projects</h2>
+          <div class="projects-grid">
+            <article class="project-card reveal">
+              <h3>Simple Website (React)</h3>
+              <p>
+                A fully responsive e-commerce frontend built using React,
+                featuring product listings, cart system, authentication,
+                filters, checkout page, and admin dashboard for managing users,
+                orders, and products.
+              </p>
+              <div class="tags">
+                <span>React</span><span>Context API / Redux</span
+                ><span>UI/UX</span>
+              </div>
+            </article>
+            <article class="project-card reveal">
+              <h3>E-Commerce Backend (Node + Express + MongoDB)</h3>
+              <p>
+                Complete backend with user authentication (JWT), product CRUD,
+                cart management, checkout, orders, payment integration, and
+                role-based admin authorization. Secure, scalable REST APIs with
+                MongoDB.
+              </p>
+              <div class="tags">
+                <span>Node.js</span><span>Express</span><span>MongoDB</span
+                ><span>JWT</span>
+              </div>
+            </article>
+            <article class="project-card reveal">
+              <h3>Weather App</h3>
+              <p>
+                JavaScript & OpenWeatherMap API — Fetches real-time data based
+                on user input. Demonstrates API integration and error handling.
+              </p>
+              <div class="tags">
+                <span>API</span><span>JS</span><span>Responsive</span>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Calculator</h3>
+              <p>
+                JavaScript, HTML, CSS — A functional calculator supporting
+                arithmetic operations with a clean UI.
+              </p>
+              <div class="tags"><span>Vanilla JS</span><span>UI</span></div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Digital Clock</h3>
+              <p>
+                Real-time clock using JavaScript and DOM updates, with a
+                polished visual display.
+              </p>
+              <div class="tags"><span>DOM</span><span>JS</span></div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Password Generator</h3>
+              <p>
+                Random password generator with complexity and length options for
+                strong passwords.
+              </p>
+              <div class="tags"><span>Security</span><span>JS</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="section container" id="skills">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill reveal">
+            <h4>Frontend</h4>
+            <div class="bar">
+              <div class="fill" data-fill="90%"></div>
+            </div>
+            <p class="small">
+              HTML5 • CSS3 • JavaScript (ES6+) • React • Bootstrap • Tailwind
+            </p>
+          </div>
+
+          <div class="skill reveal">
+            <h4>Backend</h4>
+            <div class="bar">
+              <div class="fill" data-fill="75%"></div>
+            </div>
+            <p class="small">Node.js • Express • RESTful APIs</p>
+          </div>
+
+          <div class="skill reveal">
+            <h4>Database & Tools</h4>
+            <div class="bar">
+              <div class="fill" data-fill="70%"></div>
+            </div>
+            <p class="small">MongoDB • Mongoose • Git • Postman</p>
+          </div>
+
+          <div class="skill reveal">
+            <h4>Soft Skills</h4>
+            <div class="bar">
+              <div class="fill" data-fill="88%"></div>
+            </div>
+            <p class="small">
+              Problem Solving • Communication • Time Management
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section class="section dark" id="education">
+        <div class="container">
+          <h2 class="section-title">Education</h2>
+          <div class="edu-list reveal">
+            <div class="edu-item">
+              <h4>BSCS — Pak-AIMS (Institute of Management Sciences)</h4>
+              <p><em>2024 — (on hold)</em> Lahore, Pakistan</p>
+              <p>
+                Completed a semester with programming fundamentals and web
+                development coursework.
+              </p>
+            </div>
+
+            <div class="edu-item">
+              <h4>
+                Intermediate (Pre-Medical) — Govt. Post Graduate College for
+                Women
+              </h4>
+              <p><em>2022 — 2024</em> Lahore, Pakistan</p>
+            </div>
+
+            <div class="edu-item">
+              <h4>
+                Matriculation (Science) — Govt. Shahab-ud-Din Girls High School
+              </h4>
+              <p><em>2020 — 2022</em> Lahore, Pakistan</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section container" id="contact">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-grid reveal">
+          <div class="contact-card">
+            <h3>Let's work together</h3>
+            <p>
+              Reach out for freelance projects or internships. I respond to most
+              messages quickly.
+            </p>
+            <ul class="contact-list">
+              <li>
+                <strong>Email:</strong>
+                <a href="mailto:alisbaqasim11@gmail.com"
+                  >alisbaqasim11@gmail.com</a
+                >
+              </li>
+              <li>
+                <strong>Phone:</strong>
+                <a href="tel:+923010014948">+92 301 0014948</a>
+              </li>
+              <li>
+                <strong>GitHub:</strong>
+                <a
+                  href="https://github.com/AlishbaQasim285"
+                  target="_blank"
+                  rel="noopener"
+                  >AlishbaQasim285</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <form
+            class="contact-form"
+            id="contactForm"
+            onsubmit="return handleForm(event)"
+          >
+            <label>
+              <span>Name</span>
+              <input name="name" required placeholder="Your name" />
+            </label>
+            <label>
+              <span>Email</span>
+              <input
+                name="email"
+                type="email"
+                required
+                placeholder="you@example.com"
+              />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea
+                name="msg"
+                rows="5"
+                required
+                placeholder="Short message..."
+              ></textarea>
+            </label>
+            <button class="btn primary" type="submit">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div>© <span id="year"></span> Alisba Qasim — Built with ❤️</div>
+        <div class="foot-links">
+          <a
+            href="https://github.com/AlishbaQasim285"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./jp.js"></script>
+  </body>
+</html>
